@@ -48,10 +48,10 @@ Desenvolvedor Full Stack com sólida experiência em desenvolvimento web, com fo
 ## 📬 Contato
 
 <p>
-  <a href="https://www.linkedin.com/in/SEU-USUARIO-AQUI" target="_blank">
+  <a href="https://www.linkedin.com/in/eberson-dos-santos-cosme-47137b8b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:SEU-EMAIL-AQUI">
+  <a href="mailto:eberson.santoscosme@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
   </a>
 </p>
