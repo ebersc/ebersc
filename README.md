@@ -37,7 +37,7 @@ Desenvolvedor Full Stack com sólida experiência em desenvolvimento web, com fo
 ## 📊 Estatísticas GitHub
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ebersc&hide_border=true" alt="GitHub Streak de Eberson" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=ebersc&show_icons=true&hide_border=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub de Eberson" />
 </p>
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=ebersc&no-frame=true&column=6&margin-w=8" alt="Troféus do GitHub de Eberson" />
