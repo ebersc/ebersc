@@ -37,8 +37,10 @@ Desenvolvedor Full Stack com sólida experiência em desenvolvimento web, com fo
 ## 📊 Estatísticas GitHub
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ebersc&show_icons=true&theme=default&hide_border=true&locale=pt-br&count_private=true" alt="Estatísticas do GitHub de Eberson" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ebersc&layout=compact&theme=default&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+  <img src="https://streak-stats.demolab.com?user=ebersc&hide_border=true" alt="GitHub Streak de Eberson" />
+</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ebersc&no-frame=true&column=6&margin-w=8" alt="Troféus do GitHub de Eberson" />
 </p>
 
 ---
@@ -46,10 +48,10 @@ Desenvolvedor Full Stack com sólida experiência em desenvolvimento web, com fo
 ## 📬 Contato
 
 <p>
-  <a href="https://www.linkedin.com/in/eberson-dos-santos-cosme-47137b8b/" target="_blank">
+  <a href="https://www.linkedin.com/in/SEU-USUARIO-AQUI" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:eberson.santoscosme@gmail.com">
+  <a href="mailto:SEU-EMAIL-AQUI">
     <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
   </a>
 </p>
