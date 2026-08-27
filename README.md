@@ -15,7 +15,7 @@
 Desenvolvedor Full Stack com sólida experiência em desenvolvimento web, com foco em soluções robustas com PHP e bancos de dados relacionais. Apaixonado por código limpo, boas práticas e pela constante evolução — atualmente explorando o ecossistema React para expandir meu domínio no front-end moderno.
 
 - 🔭 Trabalhando com **PHP, Laravel e SQL** no dia a dia
-- 🌱 Atualmente estudando **React**
+- 🌱 Atualmente estudando **React, Vue e Inertia.js** 
 - 🗄️ Experiência sólida com **MySQL, SQL Server, PostgreSQL e Oracle**
 - ⚡ *"Primeiro resolva o problema. Depois escreva o código."*
 
@@ -39,9 +39,9 @@ Desenvolvedor Full Stack com sólida experiência em desenvolvimento web, com fo
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=ebersc&show_icons=true&hide_border=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub de Eberson" />
 </p>
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=ebersc&no-frame=true&column=6&margin-w=8" alt="Troféus do GitHub de Eberson" />
-</p>
+</p> -->
 
 ---
 
